@@ -28,5 +28,5 @@ Mi enfoque principal es el desarrollo backend y móvil. Disfruto creando código
 
 ### Contacto
 
-*   **LinkedIn:** https://www.linkedin.com/in/joselyn-gabriela-tello-zavala-2ab65a185/ 
+*   **LinkedIn:** https://www.linkedin.com/in/joselyntellozavala
 *   **Email:** joselyntellozavala@gmail.com
